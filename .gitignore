@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+data/chroma/
+*.egg-info/
+.pytest_cache/
+.locust/
+server.log
+dist/
+build/
